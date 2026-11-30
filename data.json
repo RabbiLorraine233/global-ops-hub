@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-11-29 05:34:53 UTC",
+    "last_updated": "2026-11-30 06:07:26 UTC",
     "articles": [
         {
-            "title": "Beyond Building Apps: How to Build a TikTok Content Engine That Drives Real Users",
-            "url": "https://dev.to/robertadam987_/beyond-building-apps-how-to-build-a-tiktok-content-engine-that-drives-real-users-gjn",
-            "description": "Building a mobile app is only half the job.  You can spend months developing features, polishing the..."
+            "title": "I shipped a growth-report skill, got 0 views for 14 days \u2014 and 17 strangers cloned it anyway",
+            "url": "https://dev.to/w_bushg_ee2cdfa6c771a866/i-shipped-a-growth-report-skill-got-0-views-for-14-days-and-17-strangers-cloned-it-anyway-24h1",
+            "description": "I shipped a growth-report skill, got 0 views for 14 days \u2014 and 17 strangers cloned it..."
         },
         {
-            "title": "A practical GEO checklist: making your site readable for AI search",
-            "url": "https://dev.to/invennio/a-practical-geo-checklist-making-your-site-readable-for-ai-search-2oe6",
-            "description": "More people now get answers from an AI assistant before they ever see a list of links. Generative..."
+            "title": "Run your email marketing from Claude: a hands-on look at the Arsel MCP server",
+            "url": "https://dev.to/ghayath_arsel/run-your-email-marketing-from-claude-a-hands-on-look-at-the-arsel-mcp-server-5296",
+            "description": "Most email marketing tools were built for a person clicking around a drag-and-drop editor. AI agents..."
         },
         {
-            "title": "How to Monitor What China Says About a Brand on Weibo with Python (2026)",
-            "url": "https://dev.to/neronbaez/how-to-monitor-what-china-says-about-a-brand-on-weibo-with-python-2026-1jec",
-            "description": "Weibo (\u5fae\u535a) is where Chinese consumers react to brands in public: launches, complaints, rumors and..."
+            "title": "Waitlist tools with referral programs compared (2026): pricing and features",
+            "url": "https://dev.to/shubhamdewani/waitlist-tools-with-referral-programs-compared-2026-pricing-and-features-1h62",
+            "description": "Disclosure: I built Linejump, one of the tools below, so weigh that. I've tried to be fair: every..."
         },
         {
-            "title": "How to Get Your Competitors' Google Ads with Python (2026)",
-            "url": "https://dev.to/neronbaez/how-to-get-your-competitors-google-ads-with-python-2026-3lpf",
-            "description": "Your competitors already paid to learn which ads work. Google publishes those ads in the Google Ads..."
+            "title": "How to use the Google Ads Transparency Center, with data from 15 big advertisers",
+            "url": "https://dev.to/pikacho/how-to-use-the-google-ads-transparency-center-with-data-from-15-big-advertisers-43ka",
+            "description": "We pulled 12,925 US ads from 15 major advertisers on November 20, 2026 to show what the Transparency Center tells you and what it leaves out."
         },
         {
-            "title": "How to use Webless Agents without wasting $599 a month \u2014 the pricing math nobody posts",
-            "url": "https://dev.to/sugukavi/how-to-use-webless-agents-without-wasting-599-a-month-the-pricing-math-nobody-posts-4km4",
-            "description": "How to use Webless Agents without wasting $599 a month \u2014 the pricing math nobody..."
+            "title": "Being Recommended by ChatGPT Is the New SEO \u2014 Inside the AI Visibility Rush",
+            "url": "https://dev.to/paullovelace/being-recommended-by-chatgpt-is-the-new-seo-inside-the-ai-visibility-rush-36lm",
+            "description": "Being Recommended by ChatGPT Is the New SEO \u2014 Inside the AI Visibility Rush   For twenty..."
         }
     ]
 }
