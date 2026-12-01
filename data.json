@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-11-30 06:07:26 UTC",
+    "last_updated": "2026-12-01 14:13:58 UTC",
     "articles": [
         {
-            "title": "I shipped a growth-report skill, got 0 views for 14 days \u2014 and 17 strangers cloned it anyway",
-            "url": "https://dev.to/w_bushg_ee2cdfa6c771a866/i-shipped-a-growth-report-skill-got-0-views-for-14-days-and-17-strangers-cloned-it-anyway-24h1",
-            "description": "I shipped a growth-report skill, got 0 views for 14 days \u2014 and 17 strangers cloned it..."
+            "title": "site: showed ten pages of our site and none of them were articles",
+            "url": "https://dev.to/sitepostmortem/site-showed-ten-pages-of-our-site-and-none-of-them-were-articles-18oe",
+            "description": "Ten results from the operator, five indexed articles from URL Inspection, zero overlap. Both instruments were right."
         },
         {
-            "title": "Run your email marketing from Claude: a hands-on look at the Arsel MCP server",
-            "url": "https://dev.to/ghayath_arsel/run-your-email-marketing-from-claude-a-hands-on-look-at-the-arsel-mcp-server-5296",
-            "description": "Most email marketing tools were built for a person clicking around a drag-and-drop editor. AI agents..."
+            "title": "From Community Member to Founder: The Path That Actually Converts",
+            "url": "https://dev.to/aaronkuai/from-community-member-to-founder-the-path-that-actually-converts-2j6o",
+            "description": "Participation history is an asset most founders waste. How being known in a community before launching changes the launch, and how to convert it."
         },
         {
-            "title": "Waitlist tools with referral programs compared (2026): pricing and features",
-            "url": "https://dev.to/shubhamdewani/waitlist-tools-with-referral-programs-compared-2026-pricing-and-features-1h62",
-            "description": "Disclosure: I built Linejump, one of the tools below, so weigh that. I've tried to be fair: every..."
+            "title": "How to warm up a cold email list without burning it",
+            "url": "https://dev.to/huanqs/how-to-warm-up-a-cold-email-list-without-burning-it-30bi",
+            "description": "You inherit a list. Forty thousand addresses, no engagement data, and a new ESP. The instinct is to..."
         },
         {
-            "title": "How to use the Google Ads Transparency Center, with data from 15 big advertisers",
-            "url": "https://dev.to/pikacho/how-to-use-the-google-ads-transparency-center-with-data-from-15-big-advertisers-43ka",
-            "description": "We pulled 12,925 US ads from 15 major advertisers on November 20, 2026 to show what the Transparency Center tells you and what it leaves out."
+            "title": "Meta Pixel + Conversions API on Shopify: A De-duplication Checklist",
+            "url": "https://dev.to/crpdigital/meta-pixel-conversions-api-on-shopify-a-de-duplication-checklist-38fg",
+            "description": "If you run Facebook and Instagram ads for a Shopify store, purchase tracking has probably caused you..."
         },
         {
-            "title": "Being Recommended by ChatGPT Is the New SEO \u2014 Inside the AI Visibility Rush",
-            "url": "https://dev.to/paullovelace/being-recommended-by-chatgpt-is-the-new-seo-inside-the-ai-visibility-rush-36lm",
-            "description": "Being Recommended by ChatGPT Is the New SEO \u2014 Inside the AI Visibility Rush   For twenty..."
+            "title": "How to Get Your First Paying Customer for a SaaS or Side Project",
+            "url": "https://dev.to/radarmakers/how-to-get-your-first-paying-customer-for-a-saas-or-side-project-5838",
+            "description": "The first paying customer is not a miniature version of a growth team. It is a person with a problem..."
         }
     ]
 }
