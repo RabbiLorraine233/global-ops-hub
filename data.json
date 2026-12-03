@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-02 20:01:46 UTC",
+    "last_updated": "2026-12-03 23:43:33 UTC",
     "articles": [
         {
-            "title": "site: showed ten pages of our site and none of them were articles",
-            "url": "https://dev.to/sitepostmortem/site-showed-ten-pages-of-our-site-and-none-of-them-were-articles-18oe",
-            "description": "Ten results from the operator, five indexed articles from URL Inspection, zero overlap. Both instruments were right."
+            "title": "Which pages do AI assistants read for your category? A source-gap workflow",
+            "url": "https://dev.to/shubham_nigam_884f24c3017/which-pages-do-ai-assistants-read-for-your-category-a-source-gap-workflow-f0l",
+            "description": "Find the 10-30 pages ChatGPT and Perplexity cite for your category, check whether you're on them, and fix the gaps."
         },
         {
-            "title": "From Community Member to Founder: The Path That Actually Converts",
-            "url": "https://dev.to/aaronkuai/from-community-member-to-founder-the-path-that-actually-converts-2j6o",
-            "description": "Participation history is an asset most founders waste. How being known in a community before launching changes the launch, and how to convert it."
+            "title": "The 1280 720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**",
+            "url": "https://dev.to/revanzart/the-1280-720-lesson-why-a-zip-isnt-shippable-until-it-has-a-cover-1387",
+            "description": "The 1280\u00d7720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "How to warm up a cold email list without burning it",
-            "url": "https://dev.to/huanqs/how-to-warm-up-a-cold-email-list-without-burning-it-30bi",
-            "description": "You inherit a list. Forty thousand addresses, no engagement data, and a new ESP. The instinct is to..."
+            "title": "Why pack_product.py Renders Both a 1280\u00c3 720 Cover and a 600\u00c3 600 Thumbnail",
+            "url": "https://dev.to/revanzart/why-packproductpy-renders-both-a-1280a-720-cover-and-a-600a-600-thumbnail-3g30",
+            "description": "Why pack_product.py Renders Both a 1280\u00c3\u0097720 Cover and a 600\u00c3\u0097600 Thumbnail. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "Meta Pixel + Conversions API on Shopify: A De-duplication Checklist",
-            "url": "https://dev.to/crpdigital/meta-pixel-conversions-api-on-shopify-a-de-duplication-checklist-38fg",
-            "description": "If you run Facebook and Instagram ads for a Shopify store, purchase tracking has probably caused you..."
+            "title": "5 Reddit Scrapers Compared: Speed, Price, Fields (Dec 2026)",
+            "url": "https://dev.to/shun_dev_jp/5-reddit-scrapers-compared-speed-price-fields-dec-2026-1lj9",
+            "description": "Summary   This article compares five Apify scrapers for Reddit. Each one got the same input..."
         },
         {
-            "title": "How to Get Your First Paying Customer for a SaaS or Side Project",
-            "url": "https://dev.to/radarmakers/how-to-get-your-first-paying-customer-for-a-saas-or-side-project-5838",
-            "description": "The first paying customer is not a miniature version of a growth team. It is a person with a problem..."
+            "title": "5 Google Ads Transparency Scrapers Compared: Speed, Price, Fields (Dec 2026)",
+            "url": "https://dev.to/shun_dev_jp/5-google-ads-transparency-scrapers-compared-speed-price-fields-dec-2026-47a7",
+            "description": "Summary   This article compares five Apify scrapers for the Google Ads Transparency Center..."
         }
     ]
 }
