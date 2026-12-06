@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-05 05:58:12 UTC",
+    "last_updated": "2026-12-06 05:47:06 UTC",
     "articles": [
         {
-            "title": "Which pages do AI assistants read for your category? A source-gap workflow",
-            "url": "https://dev.to/shubham_nigam_884f24c3017/which-pages-do-ai-assistants-read-for-your-category-a-source-gap-workflow-f0l",
-            "description": "Find the 10-30 pages ChatGPT and Perplexity cite for your category, check whether you're on them, and fix the gaps."
+            "title": "AI Video Without the Camera: Five Workflows That Start With What You Already Publish",
+            "url": "https://dev.to/tm_gunderson_9cff63a7ba/ai-video-without-the-camera-five-workflows-that-start-with-what-you-already-publish-59b1",
+            "description": "Five production AI video workflows all start from an artifact the business already makes. The SMB lesson: pick the input first, not the camera."
         },
         {
-            "title": "The 1280 720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**",
-            "url": "https://dev.to/revanzart/the-1280-720-lesson-why-a-zip-isnt-shippable-until-it-has-a-cover-1387",
-            "description": "The 1280\u00d7720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "How to Add an Approval Step to Instagram DM Automation Before Messages Go Out (2026)",
+            "url": "https://dev.to/peter11241342/how-to-add-an-approval-step-to-instagram-dm-automation-before-messages-go-out-2026-2dia",
+            "description": "Automation should send the boring replies for you, not the risky ones. Here is how to put a human..."
         },
         {
-            "title": "Why pack_product.py Renders Both a 1280\u00c3 720 Cover and a 600\u00c3 600 Thumbnail",
-            "url": "https://dev.to/revanzart/why-packproductpy-renders-both-a-1280a-720-cover-and-a-600a-600-thumbnail-3g30",
-            "description": "Why pack_product.py Renders Both a 1280\u00c3\u0097720 Cover and a 600\u00c3\u0097600 Thumbnail. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "Get 500 long-tail keyword ideas from Google autocomplete in one run",
+            "url": "https://dev.to/hawtsauce/get-500-long-tail-keyword-ideas-from-google-autocomplete-in-one-run-4cka",
+            "description": "Autocomplete is the most honest keyword tool there is. Every suggestion is something real people..."
         },
         {
-            "title": "5 Reddit Scrapers Compared: Speed, Price, Fields (Dec 2026)",
-            "url": "https://dev.to/shun_dev_jp/5-reddit-scrapers-compared-speed-price-fields-dec-2026-1lj9",
-            "description": "Summary   This article compares five Apify scrapers for Reddit. Each one got the same input..."
+            "title": "How I Turn a 10 Minute Product Walkthrough Into a 2 Minute Demo",
+            "url": "https://dev.to/vasanikrish/how-i-turn-a-10-minute-product-walkthrough-into-a-2-minute-demo-2gnc",
+            "description": "A 10 minute walkthrough is a manual. A 2 minute demo is a reason to try the product. Here is how I..."
         },
         {
-            "title": "5 Google Ads Transparency Scrapers Compared: Speed, Price, Fields (Dec 2026)",
-            "url": "https://dev.to/shun_dev_jp/5-google-ads-transparency-scrapers-compared-speed-price-fields-dec-2026-47a7",
-            "description": "Summary   This article compares five Apify scrapers for the Google Ads Transparency Center..."
+            "title": "How I Package a Zip and Cover in One Command With a 60-Line Python Script",
+            "url": "https://dev.to/revanzart/how-i-package-a-zip-and-cover-in-one-command-with-a-60-line-python-script-1hpn",
+            "description": "How I Package a Zip and Cover in One Command With a 60-Line Python Script. Grounded in a real asset pipeline: platform rules, metadata, costs."
         }
     ]
 }
