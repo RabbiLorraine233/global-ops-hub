@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-07 06:09:58 UTC",
+    "last_updated": "2026-12-08 09:47:16 UTC",
     "articles": [
         {
-            "title": "AI Video Without the Camera: Five Workflows That Start With What You Already Publish",
-            "url": "https://dev.to/tm_gunderson_9cff63a7ba/ai-video-without-the-camera-five-workflows-that-start-with-what-you-already-publish-59b1",
-            "description": "Five production AI video workflows all start from an artifact the business already makes. The SMB lesson: pick the input first, not the camera."
+            "title": "Build a weekly feed of new startup launches from Show HN and Launch HN",
+            "url": "https://dev.to/hussain_ali_90678429e179f/build-a-weekly-feed-of-new-startup-launches-from-show-hn-and-launch-hn-5b7p",
+            "description": "Show HN is one of the best places to see new developer tools and startups on the day they launch. YC..."
         },
         {
-            "title": "How to Add an Approval Step to Instagram DM Automation Before Messages Go Out (2026)",
-            "url": "https://dev.to/peter11241342/how-to-add-an-approval-step-to-instagram-dm-automation-before-messages-go-out-2026-2dia",
-            "description": "Automation should send the boring replies for you, not the risky ones. Here is how to put a human..."
+            "title": "Track your app's keyword rankings on the App Store and Google Play without an ASO suite",
+            "url": "https://dev.to/omarbbv/track-your-apps-keyword-rankings-on-the-app-store-and-google-play-without-an-aso-suite-3ago",
+            "description": "ASO suites are useful, but if you only care about a handful of keywords for one or two apps, a script..."
         },
         {
-            "title": "Get 500 long-tail keyword ideas from Google autocomplete in one run",
-            "url": "https://dev.to/hawtsauce/get-500-long-tail-keyword-ideas-from-google-autocomplete-in-one-run-4cka",
-            "description": "Autocomplete is the most honest keyword tool there is. Every suggestion is something real people..."
+            "title": "Designing a 5-Message Lead Follow-Up Sequence: Timing, Channels and Stop Conditions",
+            "url": "https://dev.to/rankinsystems/designing-a-5-message-lead-follow-up-sequence-timing-channels-and-stop-conditions-52h3",
+            "description": "If you build automations for service businesses, the lead follow-up sequence is the one that pays for..."
         },
         {
-            "title": "How I Turn a 10 Minute Product Walkthrough Into a 2 Minute Demo",
-            "url": "https://dev.to/vasanikrish/how-i-turn-a-10-minute-product-walkthrough-into-a-2-minute-demo-2gnc",
-            "description": "A 10 minute walkthrough is a manual. A 2 minute demo is a reason to try the product. Here is how I..."
+            "title": "LinkedIn Ads MCP: connect LinkedIn Ads to Claude, and what the API will and won't let it do",
+            "url": "https://dev.to/hermoso/linkedin-ads-mcp-connect-linkedin-ads-to-claude-and-what-the-api-will-and-wont-let-it-do-146o",
+            "description": "If you run B2B ads, most of the work on LinkedIn happens before a campaign goes live: picking job..."
         },
         {
-            "title": "How I Package a Zip and Cover in One Command With a 60-Line Python Script",
-            "url": "https://dev.to/revanzart/how-i-package-a-zip-and-cover-in-one-command-with-a-60-line-python-script-1hpn",
-            "description": "How I Package a Zip and Cover in One Command With a 60-Line Python Script. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "Building a Lean Growth Stack for Climate Tech Startups: A Technical Guide",
+            "url": "https://dev.to/kbordoloi_heloix/building-a-lean-growth-stack-for-climate-tech-startups-a-technical-guide-28lp",
+            "description": "If you are a technical founder or early engineer at a climate tech startup, growth marketing probably..."
         }
     ]
 }
