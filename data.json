@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-09 09:36:19 UTC",
+    "last_updated": "2026-12-10 12:57:51 UTC",
     "articles": [
         {
-            "title": "Build a weekly feed of new startup launches from Show HN and Launch HN",
-            "url": "https://dev.to/hussain_ali_90678429e179f/build-a-weekly-feed-of-new-startup-launches-from-show-hn-and-launch-hn-5b7p",
-            "description": "Show HN is one of the best places to see new developer tools and startups on the day they launch. YC..."
+            "title": "Nano Banana 3 for Ad Creatives: 5 Prompts and 4 Edits Against GPT Image 2.5 and Gemini 3 Pro Image",
+            "url": "https://dev.to/toffu_ai/nano-banana-3-for-ad-creatives-5-prompts-and-4-edits-against-gpt-image-25-and-gemini-3-pro-image-11jl",
+            "description": "Google released Nano Banana 3 on 8 December 2026. We ran 5 ad-creative prompts and 4 edits, Hebrew included, next to GPT Image 2.5 Flare and Gemini 3 Pro Image."
         },
         {
-            "title": "Track your app's keyword rankings on the App Store and Google Play without an ASO suite",
-            "url": "https://dev.to/omarbbv/track-your-apps-keyword-rankings-on-the-app-store-and-google-play-without-an-aso-suite-3ago",
-            "description": "ASO suites are useful, but if you only care about a handful of keywords for one or two apps, a script..."
+            "title": "How to post a Show HN in 2026 without getting flagged",
+            "url": "https://dev.to/hatchlit/how-to-post-a-show-hn-in-2026-without-getting-flagged-4ake",
+            "description": "The numbers below come from every Show HN post in October 2026 and October 2025, taken from Hacker..."
         },
         {
-            "title": "Designing a 5-Message Lead Follow-Up Sequence: Timing, Channels and Stop Conditions",
-            "url": "https://dev.to/rankinsystems/designing-a-5-message-lead-follow-up-sequence-timing-channels-and-stop-conditions-52h3",
-            "description": "If you build automations for service businesses, the lead follow-up sequence is the one that pays for..."
+            "title": "Your side project isn't failing because of the code",
+            "url": "https://dev.to/rahul_mantri/your-side-project-isnt-failing-because-of-the-code-4pc2",
+            "description": "You know the feeling.  You spent three months of evenings on it. The architecture is clean. The tests..."
         },
         {
-            "title": "LinkedIn Ads MCP: connect LinkedIn Ads to Claude, and what the API will and won't let it do",
-            "url": "https://dev.to/hermoso/linkedin-ads-mcp-connect-linkedin-ads-to-claude-and-what-the-api-will-and-wont-let-it-do-146o",
-            "description": "If you run B2B ads, most of the work on LinkedIn happens before a campaign goes live: picking job..."
+            "title": "From Markdown File To Finished Product: How md2pdf.py Uses Reportlab",
+            "url": "https://dev.to/revanzart/from-markdown-file-to-finished-product-how-md2pdfpy-uses-reportlab-253o",
+            "description": "From Markdown File To Finished Product: How md2pdf.py Uses Reportlab. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "Building a Lean Growth Stack for Climate Tech Startups: A Technical Guide",
-            "url": "https://dev.to/kbordoloi_heloix/building-a-lean-growth-stack-for-climate-tech-startups-a-technical-guide-28lp",
-            "description": "If you are a technical founder or early engineer at a climate tech startup, growth marketing probably..."
+            "title": "\u5b9f\u7e3e\u306f\u534a\u5e74\u524d\u306e\u307e\u307e \u63d0\u6848\u30da\u30fc\u30b8\u306e\u300c\u53e4\u3044\u6570\u5b57\u300d\u3092\u670815\u5206\u3067\u66f4\u65b0\u3059\u308b\u9bae\u5ea6\u30c1\u30a7\u30c3\u30af",
+            "url": "https://dev.to/stratumpraxis/shi-ji-haban-nian-qian-nomama-ti-an-pezinogu-ishu-zi-woyue-15fen-degeng-xin-suruxian-du-tietuku-4k9d",
+            "description": "\u63d0\u6848\u30da\u30fc\u30b8\u306f\u4f5c\u3063\u3066\u7d42\u308f\u308a\u3067\u306f\u306a\u3044\u3002\u4f5c\u3063\u305f\u76f4\u5f8c\u306f\u6b63\u3057\u304b\u3063\u305f\u6570\u5b57\u304c\u3001\u534a\u5e74\u305f\u3064\u3068\u9759\u304b\u306b\u5618\u306b\u306a\u308b\u3002  \u6599\u91d1\u306f\u5024\u4e0a\u3052\u3057\u305f\u306e\u306b\u30da\u30fc\u30b8\u306f\u65e7\u6599\u91d1\u306e\u307e\u307e\u3002\u5b9f\u7e3e\u306f\u5897\u3048\u305f\u306e\u306b\u3001\u3044\u3061\u3070\u3093\u53e4\u30441\u4ef6\u3060\u3051\u304c\u8f09\u3063\u3066\u3044\u308b\u3002\u300c\u4eca\u6708\u53d7\u4ed8\u4e2d\u300d..."
         }
     ]
 }
