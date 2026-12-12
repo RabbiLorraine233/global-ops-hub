@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-11 13:38:50 UTC",
+    "last_updated": "2026-12-12 13:39:34 UTC",
     "articles": [
         {
-            "title": "Nano Banana 3 for Ad Creatives: 5 Prompts and 4 Edits Against GPT Image 2.5 and Gemini 3 Pro Image",
-            "url": "https://dev.to/toffu_ai/nano-banana-3-for-ad-creatives-5-prompts-and-4-edits-against-gpt-image-25-and-gemini-3-pro-image-11jl",
-            "description": "Google released Nano Banana 3 on 8 December 2026. We ran 5 ad-creative prompts and 4 edits, Hebrew included, next to GPT Image 2.5 Flare and Gemini 3 Pro Image."
+            "title": "Counting only confirmed Ghost members as referrals (and why clicks shouldn't count)",
+            "url": "https://dev.to/shineunil/counting-only-confirmed-ghost-members-as-referrals-and-why-clicks-shouldnt-count-4jio",
+            "description": "A referral program on a newsletter has one number at its center: how many new subscribers did this..."
         },
         {
-            "title": "How to post a Show HN in 2026 without getting flagged",
-            "url": "https://dev.to/hatchlit/how-to-post-a-show-hn-in-2026-without-getting-flagged-4ake",
-            "description": "The numbers below come from every Show HN post in October 2026 and October 2025, taken from Hacker..."
+            "title": "Four places a Next.js relaunch can lose the campaign values before the booking form ever sees them",
+            "url": "https://dev.to/hasnan_khan_dev_0/four-places-a-nextjs-relaunch-can-lose-the-campaign-values-before-the-booking-form-ever-sees-them-3nh0",
+            "description": "This article was drafted with AI help and reviewed by the author.  A business moves its website to..."
         },
         {
-            "title": "Your side project isn't failing because of the code",
-            "url": "https://dev.to/rahul_mantri/your-side-project-isnt-failing-because-of-the-code-4pc2",
-            "description": "You know the feeling.  You spent three months of evenings on it. The architecture is clean. The tests..."
+            "title": "How Parasite SEO Actually Works (and What We Measured on Our Own Off-Site Pages)",
+            "url": "https://dev.to/relxpods/how-parasite-seo-actually-works-and-what-we-measured-on-our-own-off-site-pages-2786",
+            "description": "\"Parasite SEO\" sounds like a trick, and the abusive version of it is one. But the basic idea sits..."
         },
         {
-            "title": "From Markdown File To Finished Product: How md2pdf.py Uses Reportlab",
-            "url": "https://dev.to/revanzart/from-markdown-file-to-finished-product-how-md2pdfpy-uses-reportlab-253o",
-            "description": "From Markdown File To Finished Product: How md2pdf.py Uses Reportlab. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "Break-Even ROAS Explained (With the JavaScript Math Behind My Free Calculator)",
+            "url": "https://dev.to/ali_arslanmughal_389a659/break-even-roas-explained-with-the-javascript-math-behind-my-free-calculator-1m3f",
+            "description": "A 3x ROAS on Meta or TikTok looks great in the ads dashboard. But after product cost, shipping,..."
         },
         {
-            "title": "\u5b9f\u7e3e\u306f\u534a\u5e74\u524d\u306e\u307e\u307e \u63d0\u6848\u30da\u30fc\u30b8\u306e\u300c\u53e4\u3044\u6570\u5b57\u300d\u3092\u670815\u5206\u3067\u66f4\u65b0\u3059\u308b\u9bae\u5ea6\u30c1\u30a7\u30c3\u30af",
-            "url": "https://dev.to/stratumpraxis/shi-ji-haban-nian-qian-nomama-ti-an-pezinogu-ishu-zi-woyue-15fen-degeng-xin-suruxian-du-tietuku-4k9d",
-            "description": "\u63d0\u6848\u30da\u30fc\u30b8\u306f\u4f5c\u3063\u3066\u7d42\u308f\u308a\u3067\u306f\u306a\u3044\u3002\u4f5c\u3063\u305f\u76f4\u5f8c\u306f\u6b63\u3057\u304b\u3063\u305f\u6570\u5b57\u304c\u3001\u534a\u5e74\u305f\u3064\u3068\u9759\u304b\u306b\u5618\u306b\u306a\u308b\u3002  \u6599\u91d1\u306f\u5024\u4e0a\u3052\u3057\u305f\u306e\u306b\u30da\u30fc\u30b8\u306f\u65e7\u6599\u91d1\u306e\u307e\u307e\u3002\u5b9f\u7e3e\u306f\u5897\u3048\u305f\u306e\u306b\u3001\u3044\u3061\u3070\u3093\u53e4\u30441\u4ef6\u3060\u3051\u304c\u8f09\u3063\u3066\u3044\u308b\u3002\u300c\u4eca\u6708\u53d7\u4ed8\u4e2d\u300d..."
+            "title": "I read 8,566 Google Maps listings: 22.6% of local businesses still have no website",
+            "url": "https://dev.to/eldar_elmakias_921a761c08/i-read-8566-google-maps-listings-226-of-local-businesses-still-have-no-website-2mad",
+            "description": "If you freelance as a web developer, you have probably heard that \"most small businesses already have..."
         }
     ]
 }
