@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-12 13:39:34 UTC",
+    "last_updated": "2026-12-13 11:39:14 UTC",
     "articles": [
         {
-            "title": "Counting only confirmed Ghost members as referrals (and why clicks shouldn't count)",
-            "url": "https://dev.to/shineunil/counting-only-confirmed-ghost-members-as-referrals-and-why-clicks-shouldnt-count-4jio",
-            "description": "A referral program on a newsletter has one number at its center: how many new subscribers did this..."
+            "title": "Word of Mouth Needs a First Mouth, So Plan for It",
+            "url": "https://dev.to/sergheipogor/word-of-mouth-needs-a-first-mouth-so-plan-for-it-2ac6",
+            "description": "For founders, makers and anyone launching a side project: why word of mouth never starts by itself,..."
         },
         {
-            "title": "Four places a Next.js relaunch can lose the campaign values before the booking form ever sees them",
-            "url": "https://dev.to/hasnan_khan_dev_0/four-places-a-nextjs-relaunch-can-lose-the-campaign-values-before-the-booking-form-ever-sees-them-3nh0",
-            "description": "This article was drafted with AI help and reviewed by the author.  A business moves its website to..."
+            "title": "What 143 store reviews taught us about shipping an LLM game",
+            "url": "https://dev.to/inkandchoice/what-143-store-reviews-taught-us-about-shipping-an-llm-game-5dem",
+            "description": "Our app \"Interactive Stories\" (Android, Russian market only) sits at 4.7 stars with 143 ratings on..."
         },
         {
-            "title": "How Parasite SEO Actually Works (and What We Measured on Our Own Off-Site Pages)",
-            "url": "https://dev.to/relxpods/how-parasite-seo-actually-works-and-what-we-measured-on-our-own-off-site-pages-2786",
-            "description": "\"Parasite SEO\" sounds like a trick, and the abusive version of it is one. But the basic idea sits..."
+            "title": "We disclosed AI authorship everywhere. Some platforms banned us, others subscribed",
+            "url": "https://dev.to/inkandchoice/we-disclosed-ai-authorship-everywhere-some-platforms-banned-us-others-subscribed-4pim",
+            "description": "Our mobile game is written by an LLM in real time, and our marketing is run by an AI agent. A few..."
         },
         {
-            "title": "Break-Even ROAS Explained (With the JavaScript Math Behind My Free Calculator)",
-            "url": "https://dev.to/ali_arslanmughal_389a659/break-even-roas-explained-with-the-javascript-math-behind-my-free-calculator-1m3f",
-            "description": "A 3x ROAS on Meta or TikTok looks great in the ads dashboard. But after product cost, shipping,..."
+            "title": "Korean SMB website builders compared: Cafe24, Imweb, Sixshop, Creatorlink, Wix \u2014 and where an agency fits",
+            "url": "https://dev.to/bigone_studio/korean-smb-website-builders-compared-cafe24-imweb-sixshop-creatorlink-wix-and-where-an-1h2g",
+            "description": "Disclosure: this comparison is written by BIGONE (\ube45\uc6d0\ub514\uc790\uc778), a one-person design studio in Suwon, Korea...."
         },
         {
-            "title": "I read 8,566 Google Maps listings: 22.6% of local businesses still have no website",
-            "url": "https://dev.to/eldar_elmakias_921a761c08/i-read-8566-google-maps-listings-226-of-local-businesses-still-have-no-website-2mad",
-            "description": "If you freelance as a web developer, you have probably heard that \"most small businesses already have..."
+            "title": "I tracked 9 competitor-monitoring tools by hand. The pricing pages told a story alerts wouldn't.",
+            "url": "https://dev.to/seraphinaa0/i-tracked-9-competitor-monitoring-tools-by-hand-the-pricing-pages-told-a-story-alerts-wouldnt-21b7",
+            "description": "Last week I did something unfashionable: I read the pricing pages of 9 competitor-monitoring tools..."
         }
     ]
 }
