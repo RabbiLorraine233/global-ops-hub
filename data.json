@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-13 11:39:14 UTC",
+    "last_updated": "2026-12-14 12:24:38 UTC",
     "articles": [
         {
-            "title": "Word of Mouth Needs a First Mouth, So Plan for It",
-            "url": "https://dev.to/sergheipogor/word-of-mouth-needs-a-first-mouth-so-plan-for-it-2ac6",
-            "description": "For founders, makers and anyone launching a side project: why word of mouth never starts by itself,..."
+            "title": "Best White-Label AI Chatbot Platforms for Marketing Agencies (2026\u20132027)",
+            "url": "https://dev.to/rajni_walia_e6082454c67a9/best-white-label-ai-chatbot-platforms-for-marketing-agencies-2026-2027-3i13",
+            "description": "A client asks your marketing agency to add an AI chatbot to their website. You customise the colours,..."
         },
         {
-            "title": "What 143 store reviews taught us about shipping an LLM game",
-            "url": "https://dev.to/inkandchoice/what-143-store-reviews-taught-us-about-shipping-an-llm-game-5dem",
-            "description": "Our app \"Interactive Stories\" (Android, Russian market only) sits at 4.7 stars with 143 ratings on..."
+            "title": "Screen Studio vs Jitter vs Rotato for a launch video: 30 films checked",
+            "url": "https://dev.to/mahad_ghafoor_9709ff1171a/screen-studio-vs-jitter-vs-rotato-for-a-launch-video-30-films-checked-56m5",
+            "description": "Which tool makes which part of a launch video. Prices from each tool, and 30 launch films checked second by second for what a recorder can capture."
         },
         {
-            "title": "We disclosed AI authorship everywhere. Some platforms banned us, others subscribed",
-            "url": "https://dev.to/inkandchoice/we-disclosed-ai-authorship-everywhere-some-platforms-banned-us-others-subscribed-4pim",
-            "description": "Our mobile game is written by an LLM in real time, and our marketing is run by an AI agent. A few..."
+            "title": "I checked 31 startup launch sites in December 2026. Here's what's actually still free (and the catches)",
+            "url": "https://dev.to/launchpigeon/i-checked-31-startup-launch-sites-in-december-2026-heres-whats-actually-still-free-and-the-153",
+            "description": "Most \"Product Hunt alternatives\" lists are copied from older lists. A lot of the sites in them aren't..."
         },
         {
-            "title": "Korean SMB website builders compared: Cafe24, Imweb, Sixshop, Creatorlink, Wix \u2014 and where an agency fits",
-            "url": "https://dev.to/bigone_studio/korean-smb-website-builders-compared-cafe24-imweb-sixshop-creatorlink-wix-and-where-an-1h2g",
-            "description": "Disclosure: this comparison is written by BIGONE (\ube45\uc6d0\ub514\uc790\uc778), a one-person design studio in Suwon, Korea...."
+            "title": "How to Show a Command Line Tool in a Video Without Losing Viewers",
+            "url": "https://dev.to/vasanikrish/how-to-show-a-command-line-tool-in-a-video-without-losing-viewers-3671",
+            "description": "A terminal window is the hardest thing to make watchable. Small text, long commands and a blinking..."
         },
         {
-            "title": "I tracked 9 competitor-monitoring tools by hand. The pricing pages told a story alerts wouldn't.",
-            "url": "https://dev.to/seraphinaa0/i-tracked-9-competitor-monitoring-tools-by-hand-the-pricing-pages-told-a-story-alerts-wouldnt-21b7",
-            "description": "Last week I did something unfashionable: I read the pricing pages of 9 competitor-monitoring tools..."
+            "title": "Comparing Creator Rates in JavaScript: Rounded Follower Counts Are Ranges, Not Numbers",
+            "url": "https://dev.to/roshancotocus/comparing-creator-rates-in-javascript-rounded-follower-counts-are-ranges-not-numbers-7dp",
+            "description": "A small Node script that compares influencer rates on one channel, turns labels like 52.4K into a range, ranks on the cautious cost per 1,000, and sets aside figures older than 30 days."
         }
     ]
 }
