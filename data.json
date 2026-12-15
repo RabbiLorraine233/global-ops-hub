@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-14 12:24:38 UTC",
+    "last_updated": "2026-12-15 18:16:49 UTC",
     "articles": [
         {
-            "title": "Best White-Label AI Chatbot Platforms for Marketing Agencies (2026\u20132027)",
-            "url": "https://dev.to/rajni_walia_e6082454c67a9/best-white-label-ai-chatbot-platforms-for-marketing-agencies-2026-2027-3i13",
-            "description": "A client asks your marketing agency to add an AI chatbot to their website. You customise the colours,..."
+            "title": "Watch a competitor's Google Search, Display and YouTube ads by country and get only the new ones (Ads Transparency Center, real runs)",
+            "url": "https://dev.to/forgedata/watch-a-competitors-google-search-display-and-youtube-ads-by-country-and-get-only-the-new-ones-bhm",
+            "description": "Pull the ads that point to a competitor domain in several countries from the public Google Ads Transparency Center, then get only new ads on a schedule: real runs, output, costs and an honest ad-text bug. Disclosure: I build the Actor."
         },
         {
-            "title": "Screen Studio vs Jitter vs Rotato for a launch video: 30 films checked",
-            "url": "https://dev.to/mahad_ghafoor_9709ff1171a/screen-studio-vs-jitter-vs-rotato-for-a-launch-video-30-films-checked-56m5",
-            "description": "Which tool makes which part of a launch video. Prices from each tool, and 30 launch films checked second by second for what a recorder can capture."
+            "title": "I pulled 120 Google search ads from Asana, monday.com and ClickUp. Here is what their ad copy says.",
+            "url": "https://dev.to/jimmythanh/i-pulled-120-google-search-ads-from-asana-mondaycom-and-clickup-here-is-what-their-ad-copy-says-3e0p",
+            "description": "Project management tools fight over some of the most expensive keywords in SaaS. I wanted to see how..."
         },
         {
-            "title": "I checked 31 startup launch sites in December 2026. Here's what's actually still free (and the catches)",
-            "url": "https://dev.to/launchpigeon/i-checked-31-startup-launch-sites-in-december-2026-heres-whats-actually-still-free-and-the-153",
-            "description": "Most \"Product Hunt alternatives\" lists are copied from older lists. A lot of the sites in them aren't..."
+            "title": "Researching a Substack niche: paywall share and engagement from public data",
+            "url": "https://dev.to/mrwolf-dev/researching-a-substack-niche-paywall-share-and-engagement-from-public-data-5al6",
+            "description": "I built the Actor used in this post (mr.wolf/substack-intel-mcp-server). Numbers come from runs on 29..."
         },
         {
-            "title": "How to Show a Command Line Tool in a Video Without Losing Viewers",
-            "url": "https://dev.to/vasanikrish/how-to-show-a-command-line-tool-in-a-video-without-losing-viewers-3671",
-            "description": "A terminal window is the hardest thing to make watchable. Small text, long commands and a blinking..."
+            "title": "Result cards that bring strangers back",
+            "url": "https://dev.to/waveletbobo/result-cards-that-bring-strangers-back-45ie",
+            "description": "A free tool can win a stranger's first click. A result card is what gives that stranger a reason to..."
         },
         {
-            "title": "Comparing Creator Rates in JavaScript: Rounded Follower Counts Are Ranges, Not Numbers",
-            "url": "https://dev.to/roshancotocus/comparing-creator-rates-in-javascript-rounded-follower-counts-are-ranges-not-numbers-7dp",
-            "description": "A small Node script that compares influencer rates on one channel, turns labels like 52.4K into a range, ranks on the cautious cost per 1,000, and sets aside figures older than 30 days."
+            "title": "X launch video: specs, 1080p or 720p, and the bitrate X asks for",
+            "url": "https://dev.to/mahad_ghafoor_9709ff1171a/x-launch-video-specs-1080p-or-720p-and-the-bitrate-x-asks-for-1m78",
+            "description": "X's own video limits for a launch post, whether to upload 1080p or 720p, and a tested command for a copy that meets X's recommended settings."
         }
     ]
 }
