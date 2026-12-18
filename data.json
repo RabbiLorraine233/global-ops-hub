@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-17 04:38:29 UTC",
+    "last_updated": "2026-12-18 03:54:37 UTC",
     "articles": [
         {
-            "title": "Watch a competitor's Google Search, Display and YouTube ads by country and get only the new ones (Ads Transparency Center, real runs)",
-            "url": "https://dev.to/forgedata/watch-a-competitors-google-search-display-and-youtube-ads-by-country-and-get-only-the-new-ones-bhm",
-            "description": "Pull the ads that point to a competitor domain in several countries from the public Google Ads Transparency Center, then get only new ads on a schedule: real runs, output, costs and an honest ad-text bug. Disclosure: I build the Actor."
+            "title": "A landing page under $50: what gets cut, and why it still works",
+            "url": "https://dev.to/kele8studio/a-landing-page-under-50-what-gets-cut-and-why-it-still-works-2bn9",
+            "description": "Five things a cheap landing page should cut, three it must not, and what $29 actually buys in files. Written from the seller side of a $29 kit."
         },
         {
-            "title": "I pulled 120 Google search ads from Asana, monday.com and ClickUp. Here is what their ad copy says.",
-            "url": "https://dev.to/jimmythanh/i-pulled-120-google-search-ads-from-asana-mondaycom-and-clickup-here-is-what-their-ad-copy-says-3e0p",
-            "description": "Project management tools fight over some of the most expensive keywords in SaaS. I wanted to see how..."
+            "title": "I audited 82 of my own backlinks. Only 1 was a real third-party link.",
+            "url": "https://dev.to/mentatcodes/i-audited-82-of-my-own-backlinks-only-1-was-a-real-third-party-link-3am5",
+            "description": "I had a backlink register with 82 rows for mentat.codes. It looked like distribution. Then I opened..."
         },
         {
-            "title": "Researching a Substack niche: paywall share and engagement from public data",
-            "url": "https://dev.to/mrwolf-dev/researching-a-substack-niche-paywall-share-and-engagement-from-public-data-5al6",
-            "description": "I built the Actor used in this post (mr.wolf/substack-intel-mcp-server). Numbers come from runs on 29..."
+            "title": "The first second decides a short, so I mapped hooks from 300k viral clips",
+            "url": "https://dev.to/lenavaux97/the-first-second-decides-a-short-so-i-mapped-hooks-from-300k-viral-clips-3ijo",
+            "description": "Everyone talks about the hook as if it's a vibe, but when you sort a few hundred shorts by whether..."
         },
         {
-            "title": "Result cards that bring strangers back",
-            "url": "https://dev.to/waveletbobo/result-cards-that-bring-strangers-back-45ie",
-            "description": "A free tool can win a stranger's first click. A result card is what gives that stranger a reason to..."
+            "title": "From 'I have nothing to sell' to a 37-page product: a 14-day solo e-book launch plan",
+            "url": "https://dev.to/careernote/from-i-have-nothing-to-sell-to-a-37-page-product-a-14-day-solo-e-book-launch-plan-ipo",
+            "description": "\"I have nothing to sell\" is almost always a description problem. What people mean is that their..."
         },
         {
-            "title": "X launch video: specs, 1080p or 720p, and the bitrate X asks for",
-            "url": "https://dev.to/mahad_ghafoor_9709ff1171a/x-launch-video-specs-1080p-or-720p-and-the-bitrate-x-asks-for-1m78",
-            "description": "X's own video limits for a launch post, whether to upload 1080p or 720p, and a tested command for a copy that meets X's recommended settings."
+            "title": "Can Your Marketing Automation Reimport an Unsubscribed Contact?",
+            "url": "https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1",
+            "description": "Can Your Marketing Automation Reimport an Unsubscribed Contact?   Before a Swiss small..."
         }
     ]
 }
