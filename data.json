@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-19 03:50:44 UTC",
+    "last_updated": "2026-12-20 03:38:35 UTC",
     "articles": [
         {
-            "title": "A landing page under $50: what gets cut, and why it still works",
-            "url": "https://dev.to/kele8studio/a-landing-page-under-50-what-gets-cut-and-why-it-still-works-2bn9",
-            "description": "Five things a cheap landing page should cut, three it must not, and what $29 actually buys in files. Written from the seller side of a $29 kit."
+            "title": "Gumroad fees for Korea-based sellers: exact take-home per sale and the $100 payout threshold",
+            "url": "https://dev.to/jinrov72/gumroad-fees-for-korea-based-sellers-exact-take-home-per-sale-and-the-100-payout-threshold-697",
+            "description": "The Gumroad pricing page tells you two numbers: 10% + $0.50 per direct sale and 30% flat for sales..."
         },
         {
-            "title": "I audited 82 of my own backlinks. Only 1 was a real third-party link.",
-            "url": "https://dev.to/mentatcodes/i-audited-82-of-my-own-backlinks-only-1-was-a-real-third-party-link-3am5",
-            "description": "I had a backlink register with 82 rows for mentat.codes. It looked like distribution. Then I opened..."
+            "title": "My JSON-LD template failed its own parse test \u2014 so I split Product and Service into 05a and 05b",
+            "url": "https://dev.to/techheallabs/my-json-ld-template-failed-its-own-parse-test-so-i-split-product-and-service-into-05a-and-05b-me4",
+            "description": "Yesterday I shipped a small paid kit for people whose B2B site scored badly on my free AI-search..."
         },
         {
-            "title": "The first second decides a short, so I mapped hooks from 300k viral clips",
-            "url": "https://dev.to/lenavaux97/the-first-second-decides-a-short-so-i-mapped-hooks-from-300k-viral-clips-3ijo",
-            "description": "Everyone talks about the hook as if it's a vibe, but when you sort a few hundred shorts by whether..."
+            "title": "We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earlies",
+            "url": "https://dev.to/sidegiants/we-rotate-free-promotions-across-our-ios-apps-three-days-free-each-with-one-day-between-and-the-1101",
+            "description": "Fixed calendar dates for rotating free promotions pile up prep work. We schedule an order instead: each app finishes a checklist, takes the next open slot, stays free three days, and the next starts a day later."
         },
         {
-            "title": "From 'I have nothing to sell' to a 37-page product: a 14-day solo e-book launch plan",
-            "url": "https://dev.to/careernote/from-i-have-nothing-to-sell-to-a-37-page-product-a-14-day-solo-e-book-launch-plan-ipo",
-            "description": "\"I have nothing to sell\" is almost always a description problem. What people mean is that their..."
+            "title": "How Md2pdf Turns Markdown Into Styled Manual PDFs With Two Pip Installs",
+            "url": "https://dev.to/revanzart/how-md2pdf-turns-markdown-into-styled-manual-pdfs-with-two-pip-installs-38a7",
+            "description": "How Md2pdf Turns Markdown Into Styled Manual PDFs With Two Pip Installs. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "Can Your Marketing Automation Reimport an Unsubscribed Contact?",
-            "url": "https://dev.to/isabelle_dubuis_d858453d7/can-your-marketing-automation-reimport-an-unsubscribed-contact-2kb1",
-            "description": "Can Your Marketing Automation Reimport an Unsubscribed Contact?   Before a Swiss small..."
+            "title": "The two lines that decide whether a long page gets read",
+            "url": "https://dev.to/annafu_video/the-two-lines-that-decide-whether-a-long-page-gets-read-ik2",
+            "description": "People do not read long pages. They read two lines, guess the shape of the rest, and leave or scroll...."
         }
     ]
 }
