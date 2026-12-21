@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-20 03:38:35 UTC",
+    "last_updated": "2026-12-21 03:55:52 UTC",
     "articles": [
         {
-            "title": "Gumroad fees for Korea-based sellers: exact take-home per sale and the $100 payout threshold",
-            "url": "https://dev.to/jinrov72/gumroad-fees-for-korea-based-sellers-exact-take-home-per-sale-and-the-100-payout-threshold-697",
-            "description": "The Gumroad pricing page tells you two numbers: 10% + $0.50 per direct sale and 30% flat for sales..."
+            "title": "Why fixing a 1.4% PDP conversion rate beats raising your Meta bid",
+            "url": "https://dev.to/madae_studio/why-fixing-a-14-pdp-conversion-rate-beats-raising-your-meta-bid-1p85",
+            "description": "At a $0.85 CPC, a 1.4% PDP conversion rate costs $60.71 an order. Lift it to 1.83% and the same click costs $46.45 \u2014 23.5% less without touching the bid. The page math and test queue."
         },
         {
-            "title": "My JSON-LD template failed its own parse test \u2014 so I split Product and Service into 05a and 05b",
-            "url": "https://dev.to/techheallabs/my-json-ld-template-failed-its-own-parse-test-so-i-split-product-and-service-into-05a-and-05b-me4",
-            "description": "Yesterday I shipped a small paid kit for people whose B2B site scored badly on my free AI-search..."
+            "title": "5 Technical SEO Leaks Blocking B2B SaaS & Agency Sites (+ 3-Month GSC Case Study)",
+            "url": "https://dev.to/farmernco/5-technical-seo-leaks-blocking-b2b-saas-agency-sites-3-month-gsc-case-study-phm",
+            "description": "Most B2B SaaS and agency websites are technically well built. They ship on a modern stack, pass CI,..."
         },
         {
-            "title": "We rotate free promotions across our iOS apps, three days free each with one day between, and the schedule only says the earlies",
-            "url": "https://dev.to/sidegiants/we-rotate-free-promotions-across-our-ios-apps-three-days-free-each-with-one-day-between-and-the-1101",
-            "description": "Fixed calendar dates for rotating free promotions pile up prep work. We schedule an order instead: each app finishes a checklist, takes the next open slot, stays free three days, and the next starts a day later."
+            "title": "Where $7,056/mo silently leaks in a $45k Meta + Google ad account",
+            "url": "https://dev.to/madae_studio/where-7056mo-silently-leaks-in-a-45k-meta-google-ad-account-nkc",
+            "description": "A 90-day Meta + Google audit scored 56/100 and found $7,057 a month leaking \u2014 two-thirds below break-even. The waste math, the 30-minute audit order and the four fixes."
         },
         {
-            "title": "How Md2pdf Turns Markdown Into Styled Manual PDFs With Two Pip Installs",
-            "url": "https://dev.to/revanzart/how-md2pdf-turns-markdown-into-styled-manual-pdfs-with-two-pip-installs-38a7",
-            "description": "How Md2pdf Turns Markdown Into Styled Manual PDFs With Two Pip Installs. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "The $3.20 Item That Really Costs \u20a95,928: Landed Cost Math for Importers (Worked Examples)",
+            "url": "https://dev.to/allcalc/the-320-item-that-really-costs-w5928-landed-cost-math-for-importers-worked-examples-3lkj",
+            "description": "A $3.20 item from 1688 does not cost \u20a94,416. Imported, cleared and sitting in your warehouse, it..."
         },
         {
-            "title": "The two lines that decide whether a long page gets read",
-            "url": "https://dev.to/annafu_video/the-two-lines-that-decide-whether-a-long-page-gets-read-ik2",
-            "description": "People do not read long pages. They read two lines, guess the shape of the rest, and leave or scroll...."
+            "title": "Build a podcast guest-booking list with host emails in 5 minutes (Python)",
+            "url": "https://dev.to/plainfetch/build-a-podcast-guest-booking-list-with-host-emails-in-5-minutes-python-1ip1",
+            "description": "If you've ever tried to get booked on podcasts, you know the slow part isn't the pitch. It's the..."
         }
     ]
 }
