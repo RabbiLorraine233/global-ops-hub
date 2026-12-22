@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-21 03:55:52 UTC",
+    "last_updated": "2026-12-22 05:31:26 UTC",
     "articles": [
         {
-            "title": "Why fixing a 1.4% PDP conversion rate beats raising your Meta bid",
-            "url": "https://dev.to/madae_studio/why-fixing-a-14-pdp-conversion-rate-beats-raising-your-meta-bid-1p85",
-            "description": "At a $0.85 CPC, a 1.4% PDP conversion rate costs $60.71 an order. Lift it to 1.83% and the same click costs $46.45 \u2014 23.5% less without touching the bid. The page math and test queue."
+            "title": "Local SEO for one business: the part that lives in your code",
+            "url": "https://dev.to/depk/local-seo-for-one-business-the-part-that-lives-in-your-code-4n3b",
+            "description": "A local business can have a decent website, a filled-in Google Business Profile, and still not appear..."
         },
         {
-            "title": "5 Technical SEO Leaks Blocking B2B SaaS & Agency Sites (+ 3-Month GSC Case Study)",
-            "url": "https://dev.to/farmernco/5-technical-seo-leaks-blocking-b2b-saas-agency-sites-3-month-gsc-case-study-phm",
-            "description": "Most B2B SaaS and agency websites are technically well built. They ship on a modern stack, pass CI,..."
+            "title": "Build a Facebook Ads Cost-per-Customer Calculator in Google Sheets",
+            "url": "https://dev.to/msaqibdev/build-a-facebook-ads-cost-per-customer-calculator-in-google-sheets-30j6",
+            "description": "Ads Manager tells you cost per click and cost per result. It doesn't tell you what a paying customer..."
         },
         {
-            "title": "Where $7,056/mo silently leaks in a $45k Meta + Google ad account",
-            "url": "https://dev.to/madae_studio/where-7056mo-silently-leaks-in-a-45k-meta-google-ad-account-nkc",
-            "description": "A 90-day Meta + Google audit scored 56/100 and found $7,057 a month leaking \u2014 two-thirds below break-even. The waste math, the 30-minute audit order and the four fixes."
+            "title": "Chat mockup sizes: how to export screenshots that stay sharp on landing pages and slides",
+            "url": "https://dev.to/mockupchat/chat-mockup-sizes-how-to-export-screenshots-that-stay-sharp-on-landing-pages-and-slides-5gaj",
+            "description": "A practical cheat sheet for exporting chat mockups at the right size for hero sections, slides, stores and social posts."
         },
         {
-            "title": "The $3.20 Item That Really Costs \u20a95,928: Landed Cost Math for Importers (Worked Examples)",
-            "url": "https://dev.to/allcalc/the-320-item-that-really-costs-w5928-landed-cost-math-for-importers-worked-examples-3lkj",
-            "description": "A $3.20 item from 1688 does not cost \u20a94,416. Imported, cleared and sitting in your warehouse, it..."
+            "title": "The 95/100 Gate: Designing an Adversarial Review Agent for Content",
+            "url": "https://dev.to/duandigi/the-95100-gate-designing-an-adversarial-review-agent-for-content-lc8",
+            "description": "An AI content review agent that grades 94, 96, 97 on everything is not a gate. It is a mirror. The..."
         },
         {
-            "title": "Build a podcast guest-booking list with host emails in 5 minutes (Python)",
-            "url": "https://dev.to/plainfetch/build-a-podcast-guest-booking-list-with-host-emails-in-5-minutes-python-1ip1",
-            "description": "If you've ever tried to get booked on podcasts, you know the slow part isn't the pitch. It's the..."
+            "title": "Already Ticked: A Study of Pre-Checked Marketing Consent on 38 Indian D2C Checkout Pages",
+            "url": "https://dev.to/secularlabsco/already-ticked-a-study-of-pre-checked-marketing-consent-on-38-indian-d2c-checkout-pages-poe",
+            "description": "When customers shop online, the checkout process is often where they make important decisions about..."
         }
     ]
 }
