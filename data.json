@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-23 04:45:45 UTC",
+    "last_updated": "2026-12-24 04:51:36 UTC",
     "articles": [
         {
-            "title": "How to get your product cited by ChatGPT and other AI engines",
-            "url": "https://dev.to/farooqchisty/how-to-get-your-product-cited-by-chatgpt-and-other-ai-engines-4m20",
-            "description": "AI engines answer buyer questions from pages they find through search. We tested which pages they..."
+            "title": "What happened when we ran $15/day Google App Campaigns for two small indie Android apps (real numbers)",
+            "url": "https://dev.to/cashroplatform/what-happened-when-we-ran-15day-google-app-campaigns-for-two-small-indie-android-apps-real-2g0h",
+            "description": "Originally published on Cashro Platform Notes.  We're a small team in South Korea. In December 2026..."
         },
         {
-            "title": "How Much Does a Technical SEO Audit Cost in 2026?",
-            "url": "https://dev.to/yaacode/how-much-does-a-technical-seo-audit-cost-in-2026-2e1j",
-            "description": "A technical SEO audit costs between $500 and $15,000, with most small and mid-sized sites landing at..."
+            "title": "A 4.53 brand ROAS is 2.04 incremental: 220 of 400 orders would have arrived anyway",
+            "url": "https://dev.to/madae_studio/a-453x-brand-roas-is-204x-incremental-220-of-400-orders-would-have-arrived-anyway-1maf",
+            "description": "A $30,000 search budget with 20% on brand pulls a 4.53\u00d7 reported ROAS \u2014 2.04\u00d7 once 55% organic overlap is removed. 220 orders overstate contribution by $9,275 a month. Five gates, six profiles."
         },
         {
-            "title": "\ub274\uc2a4\ub808\ud130 \ud50c\ub7ab\ud3fc\u00b7\ub300\ub7c9\uba54\uc77c \ubc1c\uc1a1 \uc5c5\uccb4\uc758 \uacf5\uac1c \uc544\uce74\uc774\ube0c \uc124\uacc4 \u2014 \ub274\uc2a4\ub808\ud130 \ud398\uc774\uc9c0\u00b7\uc774\uc288 API 10\uac1c\ub85c \ubc1c\ud589 \ud30c\uc774\ud504\ub77c\uc778\uc744 \ub9cc\ub4e0\ub2e4",
-            "url": "https://dev.to/ezsender/nyuseureteo-peulraespomdaeryangmeil-balsong-eobceyi-gonggae-akaibeu-seolgye-nyuseureteo-peijiisyu-api-10gaero-balhaeng-paipeuraineul-mandeunda-1fn0",
-            "description": "\ubcf4\ub0b8 \uba54\uc77c\uc740 \ubc1b\uc740\ud3b8\uc9c0\ud568\uc5d0\uc11c \uae08\ubc29 \ubc00\ub824 \ub0b4\ub824\uac11\ub2c8\ub2e4. \uc5f4\ud758 \ub4a4\uc5d0 \uac19\uc740 \ub0b4\uc6a9\uc744 \ub2e4\uc2dc \ubcf4\uc5ec \uc8fc\uace0 \uc2f6\uc5b4\ub3c4, \uc0c8\ub85c \ub4e4\uc5b4\uc628 \ub3c5\uc790\uac00 \uc9c0\ub09c \ud638\ub97c \ucc3e\uc544\ubcfc \uacf3\ub3c4 \uc5c6\uc2b5\ub2c8\ub2e4. \uadf8\ub798\uc11c \ub274\uc2a4\ub808\ud130\ub97c \uc624\ub798..."
+            "title": "Generating stipple mountain launch graphics with Blender 5.2 and Python",
+            "url": "https://dev.to/sunfield_dev/generating-stipple-mountain-launch-graphics-with-blender-52-and-python-hoc",
+            "description": "Most technical launch visuals follow a strict editorial recipe. Monochrome halftone topography fills..."
         },
         {
-            "title": "AI answers named SEO agencies in 23% of category answers and local businesses in 4% \u2014 same method",
-            "url": "https://dev.to/sahmthebot/ai-answers-named-seo-agencies-in-23-of-category-answers-and-local-businesses-in-4-same-method-1pm2",
-            "description": "I ran the same audit on two very different groups of businesses: 14 SEO agencies and 4 ordinary local..."
+            "title": "AI Model Prices Checked Against the Bill: Video, Image and Voice at No Markup",
+            "url": "https://dev.to/hermoso/ai-model-prices-checked-against-the-bill-video-image-and-voice-at-no-markup-2klb",
+            "description": "What Kling, Veo, MiniMax, Nano Banana and ElevenLabs list per second, per image and per 1,000 characters, a worked example of each, and what the render really cost us. Where they match, and the two rows that do not."
         },
         {
-            "title": "\u00c3 720 or 600\u00c3 600: What Each Size Does in pack_product.py and Why",
-            "url": "https://dev.to/revanzart/a-720-or-600a-600-what-each-size-does-in-packproductpy-and-why-44c1",
-            "description": "\u00c3\u0097720 or 600\u00c3\u0097600: What Each Size Does in pack_product.py and Why. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "Semrush MCP Review: Tools, Unit Costs and Limits",
+            "url": "https://dev.to/siamak_freydoonnejad_bf1c/semrush-mcp-review-tools-unit-costs-and-limits-51kn",
+            "description": "Semrush\u2019s MCP server reviewed: its 14 tools, setup in Claude, which plans include it, what 50,000 API units actually buy, and where the limits bite."
         }
     ]
 }
