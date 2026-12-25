@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-24 04:51:36 UTC",
+    "last_updated": "2026-12-25 04:37:50 UTC",
     "articles": [
         {
-            "title": "What happened when we ran $15/day Google App Campaigns for two small indie Android apps (real numbers)",
-            "url": "https://dev.to/cashroplatform/what-happened-when-we-ran-15day-google-app-campaigns-for-two-small-indie-android-apps-real-2g0h",
-            "description": "Originally published on Cashro Platform Notes.  We're a small team in South Korea. In December 2026..."
+            "title": "The three sentences around a countdown",
+            "url": "https://dev.to/gosu1210/the-three-sentences-around-a-countdown-2d29",
+            "description": "A countdown is a promise with a deadline attached, and the copy around it is where stores..."
         },
         {
-            "title": "A 4.53 brand ROAS is 2.04 incremental: 220 of 400 orders would have arrived anyway",
-            "url": "https://dev.to/madae_studio/a-453x-brand-roas-is-204x-incremental-220-of-400-orders-would-have-arrived-anyway-1maf",
-            "description": "A $30,000 search budget with 20% on brand pulls a 4.53\u00d7 reported ROAS \u2014 2.04\u00d7 once 55% organic overlap is removed. 220 orders overstate contribution by $9,275 a month. Five gates, six profiles."
+            "title": "Como eu monto o funil de Google Ads do meu SaaS, da busca \u00e0 primeira fatura paga",
+            "url": "https://dev.to/toledokaiky/como-eu-monto-o-funil-de-google-ads-do-meu-saas-da-busca-a-primeira-fatura-paga-3jmf",
+            "description": "Aviso: sou o Kaiky Toledo, fundador da GIO Brain, um SaaS de IA para m\u00eddia paga. Escrevi este texto..."
         },
         {
-            "title": "Generating stipple mountain launch graphics with Blender 5.2 and Python",
-            "url": "https://dev.to/sunfield_dev/generating-stipple-mountain-launch-graphics-with-blender-52-and-python-hoc",
-            "description": "Most technical launch visuals follow a strict editorial recipe. Monochrome halftone topography fills..."
+            "title": "Does Schema Markup Get You Cited by AI? What a 730-Citation Study Found",
+            "url": "https://dev.to/313automationspak/does-schema-markup-get-you-cited-by-ai-what-a-730-citation-study-found-43f2",
+            "description": "Originally published on 313automations.com.  Adding schema markup will not, by itself, get your pages..."
         },
         {
-            "title": "AI Model Prices Checked Against the Bill: Video, Image and Voice at No Markup",
-            "url": "https://dev.to/hermoso/ai-model-prices-checked-against-the-bill-video-image-and-voice-at-no-markup-2klb",
-            "description": "What Kling, Veo, MiniMax, Nano Banana and ElevenLabs list per second, per image and per 1,000 characters, a worked example of each, and what the render really cost us. Where they match, and the two rows that do not."
+            "title": "Filename Fallback In A 39-Product Batch: Trading Pretty Titles For Metadata That Actually Passes QC",
+            "url": "https://dev.to/revanzart/filename-fallback-in-a-39-product-batch-trading-pretty-titles-for-metadata-that-actually-passes-qc-d9g",
+            "description": "Filename Fallback In A 39-Product Batch: Trading Pretty Titles For Metadata That Actually Passes QC. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "Semrush MCP Review: Tools, Unit Costs and Limits",
-            "url": "https://dev.to/siamak_freydoonnejad_bf1c/semrush-mcp-review-tools-unit-costs-and-limits-51kn",
-            "description": "Semrush\u2019s MCP server reviewed: its 14 tools, setup in Claude, which plans include it, what 50,000 API units actually buy, and where the limits bite."
+            "title": "Cover Art And Thumbnail Sizes In My 39-Product Batch: Rendering 1280 720 And 600 600 In One Script",
+            "url": "https://dev.to/revanzart/cover-art-and-thumbnail-sizes-in-my-39-product-batch-rendering-1280-720-and-600-600-in-one-script-5elk",
+            "description": "Cover Art And Thumbnail Sizes In My 39-Product Batch: Rendering 1280\u00d7720 And 600\u00d7600 In One Script. Grounded in a real asset pipeline: platform rules, metadata, costs."
         }
     ]
 }
