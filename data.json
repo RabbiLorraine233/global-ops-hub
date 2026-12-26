@@ -1,30 +1,30 @@
 {
-    "last_updated": "2026-12-25 04:37:50 UTC",
+    "last_updated": "2026-12-26 04:34:19 UTC",
     "articles": [
         {
-            "title": "The three sentences around a countdown",
-            "url": "https://dev.to/gosu1210/the-three-sentences-around-a-countdown-2d29",
-            "description": "A countdown is a promise with a deadline attached, and the copy around it is where stores..."
+            "title": "Building Instagram Comment-to-DM Automation on Meta's Official API",
+            "url": "https://dev.to/reza_last4m/building-instagram-comment-to-dm-automation-on-metas-official-api-3lf7",
+            "description": "Comment-to-DM automation looks simple from the outside: someone comments a keyword on a post or reel,..."
         },
         {
-            "title": "Como eu monto o funil de Google Ads do meu SaaS, da busca \u00e0 primeira fatura paga",
-            "url": "https://dev.to/toledokaiky/como-eu-monto-o-funil-de-google-ads-do-meu-saas-da-busca-a-primeira-fatura-paga-3jmf",
-            "description": "Aviso: sou o Kaiky Toledo, fundador da GIO Brain, um SaaS de IA para m\u00eddia paga. Escrevi este texto..."
+            "title": "Cut the voice track first: fixing short-video pacing before you touch a single visual",
+            "url": "https://dev.to/clickpopai/cut-the-voice-track-first-fixing-short-video-pacing-before-you-touch-a-single-visual-4gm9",
+            "description": "Disclosure up front: we build ClickPop, an AI video studio. Most short vertical videos feel slow for..."
         },
         {
-            "title": "Does Schema Markup Get You Cited by AI? What a 730-Citation Study Found",
-            "url": "https://dev.to/313automationspak/does-schema-markup-get-you-cited-by-ai-what-a-730-citation-study-found-43f2",
-            "description": "Originally published on 313automations.com.  Adding schema markup will not, by itself, get your pages..."
+            "title": "Writing High-Converting SaaS Landing Page Copy Without Generic AI Buzzwords",
+            "url": "https://dev.to/luka_3f773b010e03a19a242a/writing-high-converting-saas-landing-page-copy-without-generic-ai-buzzwords-aom",
+            "description": "You can spot AI-generated SaaS landing pages in two seconds: \"Supercharge your workflow\", \"Unlock..."
         },
         {
-            "title": "Filename Fallback In A 39-Product Batch: Trading Pretty Titles For Metadata That Actually Passes QC",
-            "url": "https://dev.to/revanzart/filename-fallback-in-a-39-product-batch-trading-pretty-titles-for-metadata-that-actually-passes-qc-d9g",
-            "description": "Filename Fallback In A 39-Product Batch: Trading Pretty Titles For Metadata That Actually Passes QC. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "The Buyer Wanted Vectors, So We Shipped the 1280 720 Cover Anyway \u2014 Here's Why**",
+            "url": "https://dev.to/revanzart/the-buyer-wanted-vectors-so-we-shipped-the-1280-720-cover-anyway-heres-why-5h8n",
+            "description": "The Buyer Wanted Vectors, So We Shipped the 1280\u00d7720 Cover Anyway \u2014 Here's Why**. Grounded in a real asset pipeline: platform rules, metadata, costs."
         },
         {
-            "title": "Cover Art And Thumbnail Sizes In My 39-Product Batch: Rendering 1280 720 And 600 600 In One Script",
-            "url": "https://dev.to/revanzart/cover-art-and-thumbnail-sizes-in-my-39-product-batch-rendering-1280-720-and-600-600-in-one-script-5elk",
-            "description": "Cover Art And Thumbnail Sizes In My 39-Product Batch: Rendering 1280\u00d7720 And 600\u00d7600 In One Script. Grounded in a real asset pipeline: platform rules, metadata, costs."
+            "title": "The 1280 720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**",
+            "url": "https://dev.to/revanzart/the-1280-720-lesson-why-a-zip-isnt-shippable-until-it-has-a-cover-46m1",
+            "description": "The 1280\u00d7720 Lesson: Why a Zip Isn't Shippable Until It Has a Cover\"**. Grounded in a real asset pipeline: platform rules, metadata, costs."
         }
     ]
 }
